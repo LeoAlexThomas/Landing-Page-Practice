@@ -1,0 +1,22 @@
+/* root colors */
+:root {
+  --orange-color: #da722c;
+  --blue-color: #057ada;
+  --light-blue-color: #e8f7fb;
+  --dark-blue-color: #023047;
+  --black-color: #070917;
+  --purple-color: #6f7dfb;
+}
+
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+/* base style is done */
